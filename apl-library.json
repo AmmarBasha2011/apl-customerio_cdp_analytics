@@ -1,0 +1,20 @@
+{
+  "name": "customerio_cdp_analytics",
+  "package": "customerio-cdp-analytics",
+  "version": "1.0.0",
+  "title": "مكتبة customerio_cdp_analytics — مكتبة customerio للغة APL للغة APL",
+  "description": "مكتبة customerio للغة APL. كلمات عربية للغة APL تلف حزمة customerio.",
+  "entry": "customerio_cdp_analytics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "customerio-cdp-analytics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "customerio_cdp_analytics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-customerio_cdp_analytics"
+}
